@@ -5,3 +5,7 @@ O tipo de cada membro é definido pela função T. T(m) é PRIMITIVO se o membro
 O empacotamento de um dado tipo é definido pela função E, E : T -> V, uma função que define para um tipo a sequência de bytes correspondente para armazenar um valor desse tipo.
 
 Dada as definições acima, serialização de um objeto o é dada por S(o) = { v1, v2, ..., vn }, onde vi = E(mi) para i = 1..k e, adicionalmente, T(mi) = PRIMITIVO e |M(o)| = k. Nos casos onde T(mi) = REFERENCIA, E(mi) é definido como S(mi). 
+
+S(o) não é suficiente para serializar o. Afinal, dada a sequência de bytes S(o), como saber quais os membros do objeto que está ali serializado? Também é necessário guardar metainformações sobre o objeto em questão. Definimos, finalmente, P(o) como a união de metainformações de o, I(o), com os dados propriamente ditos, S(o). Ou seja, P(o) = (I(o), S(o)). 
+
+Tendo em vista o exposto acima, a presente biblioteca é uma proposta para serializar um objeto o, ou seja, produzir a sequência de bytes correspondente, P(o) e, no sentido inverso, dado P(o), desserializar essa sequência no objeto o. 
