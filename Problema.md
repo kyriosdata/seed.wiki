@@ -8,4 +8,4 @@ Dada as definições acima, serialização de um objeto o é dada por S(o) = { v
 
 S(o) não é suficiente para serializar o. Afinal, dada a sequência de bytes S(o), como saber quais os membros do objeto que está ali serializado? Também é necessário guardar metainformações sobre o objeto em questão. Definimos, finalmente, P(o) como a união de metainformações de o, I(o), com os dados propriamente ditos, S(o). Ou seja, P(o) = (I(o), S(o)). 
 
-Tendo em vista o exposto acima, a presente biblioteca é uma proposta para serializar um objeto o, ou seja, produzir a sequência de bytes correspondente, P(o) e, no sentido inverso, dado P(o), desserializar essa sequência no objeto o. 
+Tendo em vista o exposto acima, a presente biblioteca oferece serviços para serializar um objeto o, ou seja, produzir a sequência de bytes correspondente, P(o) e, no sentido inverso, dado P(o), desserializar essa sequência no objeto o. 
