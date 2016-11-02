@@ -1,0 +1,1 @@
+Objetos são formados pela combinação de membros, ou seja, dados primitivos e objetos (referências). De forma genérica, dado um objeto o, M(o) = {m1, m2, ..., mk} define os membros do objeto o, nesse caso, k membros. Adicionalmente, T(m) é PRIMITIVO se o membro m é definido por um tipo primitivo e REFERENCIA se o membro m é a referência para algum objeto. 
